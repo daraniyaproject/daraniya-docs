@@ -66,5 +66,5 @@ export type ResultsData = {
 
 export type ViewMode = "clusters" | "outcome";
 export type PeriodFilter = "all" | "oos" | "train";
-export type TabId = "dashboard" | "guide";
+export type RouteId = "home" | "dashboard" | "vol-1" | "vol-2" | "vol-3" | "vol-4";
 export type ThemeMode = "light" | "dark";
