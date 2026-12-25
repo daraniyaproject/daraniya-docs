@@ -1,0 +1,191 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-fa: "Vazirmatn", "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+:root {
+  color-scheme: light;
+  --bg: #f6f4ef;
+  --bg-elev: #fffcf7;
+  --bg-muted: #efece4;
+  --ink: #1c1917;
+  --ink-soft: #57534e;
+  --ink-faint: #78716c;
+  --line: #e4dfd4;
+  --line-strong: #d6d0c4;
+  --accent: #1d4ed8;
+  --heat-neg: #b91c1c;
+  --heat-pos: #1d4ed8;
+  --heat-mid: #f5f1e8;
+}
+
+.dark {
+  color-scheme: dark;
+  --bg: #12110f;
+  --bg-elev: #1a1916;
+  --bg-muted: #24221e;
+  --ink: #f5f0e8;
+  --ink-soft: #c4bdb0;
+  --ink-faint: #9a9286;
+  --line: #2e2b26;
+  --line-strong: #3f3b34;
+  --accent: #93c5fd;
+  --heat-neg: #f87171;
+  --heat-pos: #60a5fa;
+  --heat-mid: #24221e;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-fa);
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+.ltr {
+  direction: ltr;
+  font-family: var(--font-sans);
+}
+
+.mono {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.fa {
+  font-family: var(--font-fa);
+}
+
+.guide-prose {
+  direction: rtl;
+  font-family: var(--font-fa);
+  color: var(--ink);
+  line-height: 2;
+  font-size: 1.05rem;
+}
+
+.guide-prose h1,
+.guide-prose h2,
+.guide-prose h3,
+.guide-prose h4 {
+  font-weight: 700;
+  line-height: 1.6;
+  color: var(--ink);
+}
+
+.guide-prose h1 {
+  font-size: 1.85rem;
+  margin: 0 0 0.6rem;
+}
+
+.guide-prose h2 {
+  font-size: 1.4rem;
+  margin: 2.4rem 0 0.7rem;
+  padding-top: 0.4rem;
+}
+
+.guide-prose h3 {
+  font-size: 1.15rem;
+  margin: 1.8rem 0 0.5rem;
+}
+
+.guide-prose h4 {
+  font-size: 1.02rem;
+  margin: 1.4rem 0 0.4rem;
+}
+
+.guide-prose p,
+.guide-prose li,
+.guide-prose blockquote {
+  color: var(--ink-soft);
+}
+
+.guide-prose p {
+  margin: 0.85rem 0;
+}
+
+.guide-prose ul,
+.guide-prose ol {
+  margin: 0.7rem 0 0.7rem 0;
+  padding-right: 1.3rem;
+}
+
+.guide-prose li {
+  margin: 0.35rem 0;
+}
+
+.guide-prose blockquote {
+  margin: 1.2rem 0;
+  padding: 0.2rem 1rem 0.2rem 0;
+  border-right: 3px solid var(--line-strong);
+}
+
+.guide-prose hr {
+  border: 0;
+  border-top: 1px solid var(--line);
+  margin: 2rem 0;
+}
+
+.guide-prose a {
+  color: var(--accent);
+  text-underline-offset: 3px;
+}
+
+.guide-prose strong {
+  color: var(--ink);
+  font-weight: 650;
+}
+
+.guide-prose code {
+  font-family: var(--font-mono);
+  font-size: 0.86em;
+  direction: ltr;
+  unicode-bidi: isolate;
+  background: var(--bg-muted);
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  padding: 0.05rem 0.35rem;
+}
+
+.guide-prose table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1.2rem 0 1.6rem;
+  font-size: 0.95rem;
+  direction: rtl;
+}
+
+.guide-prose th,
+.guide-prose td {
+  border: 1px solid var(--line);
+  padding: 0.65rem 0.75rem;
+  text-align: center;
+}
+
+.guide-prose th {
+  background: var(--bg-muted);
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.guide-prose td {
+  color: var(--ink-soft);
+  background: var(--bg-elev);
+}
+
+.guide-prose em {
+  font-style: italic;
+}
