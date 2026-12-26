@@ -46,9 +46,9 @@ function ProfitFactorPanel({
   const chart = useMemo(() => {
     const W = 520;
     const H = 300;
-    const L = 46;
-    const R = 16;
-    const T = 24;
+    const L = 42;
+    const R = 18;
+    const T = 28;
     const B = 48;
     const plotW = W - L - R;
     const plotH = H - T - B;
@@ -84,7 +84,7 @@ function ProfitFactorPanel({
                 y={y + 4}
                 textAnchor="end"
                 fill="var(--ink-faint)"
-                fontSize={11}
+                fontSize={12}
                 fontFamily="IBM Plex Mono, monospace"
               >
                 {tick.toFixed(1)}
@@ -103,13 +103,13 @@ function ProfitFactorPanel({
         />
         <text
           x={chart.W - chart.R}
-          y={chart.sy(1) - 6}
+          y={chart.T - 8}
           textAnchor="end"
           fill="var(--ink-soft)"
-          fontSize={11}
+          fontSize={12}
           fontFamily="IBM Plex Mono, monospace"
         >
-          PF = 1.0
+          Dashed line = PF 1.0
         </text>
         {ENGINE_HISTORY.map((engine, index) => {
           const gx = chart.L + index * chart.groupW + chart.groupW / 2;
@@ -174,9 +174,9 @@ function HistoryPanel({
   const chart = useMemo(() => {
     const W = 520;
     const H = 300;
-    const L = 50;
-    const R = 44;
-    const T = 24;
+    const L = 48;
+    const R = 46;
+    const T = 28;
     const B = 48;
     const plotW = W - L - R;
     const plotH = H - T - B;
@@ -217,7 +217,7 @@ function HistoryPanel({
                 y={y + 4}
                 textAnchor="end"
                 fill="var(--ink-faint)"
-                fontSize={11}
+                fontSize={12}
                 fontFamily="IBM Plex Mono, monospace"
               >
                 {`${Math.round(chart.yReturnMax * tick)}%`}
@@ -227,7 +227,7 @@ function HistoryPanel({
                 y={y + 4}
                 textAnchor="start"
                 fill="var(--ink-faint)"
-                fontSize={11}
+                fontSize={12}
                 fontFamily="IBM Plex Mono, monospace"
               >
                 {`${(chart.yDdMax * tick).toFixed(1)}%`}

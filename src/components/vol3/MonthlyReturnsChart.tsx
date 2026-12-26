@@ -23,18 +23,19 @@ export function MonthlyReturnsChart() {
   const meta = SERIES.find((item) => item.id === seriesId) ?? SERIES[0];
 
   const chart = useMemo(() => {
-    const W = 860;
-    const H = 340;
-    const L = 48;
-    const R = 16;
-    const T = 20;
-    const B = 72;
+    const W = 920;
+    const H = 400;
+    const L = 52;
+    const R = 18;
+    const T = 18;
+    const B = 92;
     const plotW = W - L - R;
     const plotH = H - T - B;
     const values = series.months.map((point) => point.return_pct);
-    const maxAbs = Math.max(...values.map((value) => Math.abs(value)), 1);
-    const yMax = maxAbs * 1.18;
-    const yMin = -yMax;
+    const maxPos = Math.max(...values, 1);
+    const minNeg = Math.min(...values, 0);
+    const yMax = maxPos * 1.16;
+    const yMin = Math.min(minNeg * 1.45, -Math.max(6, Math.abs(minNeg) * 1.45));
     const groupW = plotW / series.months.length;
     const barW = Math.min(18, groupW * 0.62);
     const sy = (value: number) => T + ((yMax - value) / (yMax - yMin)) * plotH;
@@ -91,33 +92,34 @@ export function MonthlyReturnsChart() {
         </div>
       </div>
 
-      <div className="relative overflow-x-auto">
+      <p className="text-[12px] text-[var(--ink-faint)] sm:hidden">Swipe sideways to see all 24 months.</p>
+      <div className="relative overflow-x-auto pb-1">
         <svg
           viewBox={`0 0 ${chart.W} ${chart.H}`}
           width="100%"
           role="img"
           aria-label={`Monthly returns for ${meta.pillLabel}`}
-          className="min-w-[720px]"
+          className="min-w-[760px]"
           onPointerLeave={() => setHover(null)}
         >
-          {[-1, -0.5, 0, 0.5, 1].map((tick) => {
-            const value = chart.yMax * tick;
+          {[chart.yMin, 0, chart.yMax / 2, chart.yMax].map((value) => {
             const y = chart.sy(value);
+            const isZero = Math.abs(value) < 0.001;
             return (
-              <g key={tick}>
+              <g key={value}>
                 <line
                   x1={chart.L}
                   x2={chart.W - chart.R}
                   y1={y}
                   y2={y}
-                  stroke={tick === 0 ? "var(--ink-soft)" : "var(--line)"}
-                  strokeWidth={tick === 0 ? 1.4 : 1}
+                  stroke={isZero ? "var(--ink-soft)" : "var(--line)"}
+                  strokeWidth={isZero ? 1.6 : 1}
                 />
                 <text
                   x={chart.L - 8}
                   y={y + 4}
                   textAnchor="end"
-                  fill="var(--ink-faint)"
+                  fill={isZero ? "var(--ink)" : "var(--ink-faint)"}
                   fontSize={11}
                   fontFamily="IBM Plex Mono, monospace"
                 >
@@ -126,16 +128,6 @@ export function MonthlyReturnsChart() {
               </g>
             );
           })}
-          <text
-            x={chart.W - chart.R}
-            y={chart.sy(0) - 6}
-            textAnchor="end"
-            fill="var(--ink-soft)"
-            fontSize={11}
-            fontFamily="IBM Plex Mono, monospace"
-          >
-            0%
-          </text>
           {series.months.map((point, index) => {
             const gx = chart.L + index * chart.groupW + chart.groupW / 2;
             const x = gx - chart.barW / 2;
@@ -160,12 +152,12 @@ export function MonthlyReturnsChart() {
                 />
                 <text
                   x={gx}
-                  y={chart.H - 28}
+                  y={chart.H - chart.B + 16}
                   textAnchor="end"
                   fill="var(--ink-soft)"
                   fontSize={10}
                   fontFamily="Inter, sans-serif"
-                  transform={`rotate(-55 ${gx} ${chart.H - 28})`}
+                  transform={`rotate(-50 ${gx} ${chart.H - chart.B + 16})`}
                 >
                   {point.label}
                 </text>

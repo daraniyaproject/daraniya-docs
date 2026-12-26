@@ -27,8 +27,8 @@ export function WindowPerformanceExplorer() {
   const chart = useMemo(() => {
     const W = 720;
     const H = 320;
-    const L = 54;
-    const R = 48;
+    const L = 58;
+    const R = 64;
     const T = 24;
     const B = 52;
     const plotW = W - L - R;
@@ -80,7 +80,7 @@ export function WindowPerformanceExplorer() {
           width="100%"
           role="img"
           aria-label="Net return and max drawdown across four time windows"
-          className="min-w-[560px]"
+          className="h-auto w-full"
           onPointerLeave={() => setHover(null)}
         >
           {[0, 0.25, 0.5, 0.75, 1].map((tick) => {
@@ -93,7 +93,7 @@ export function WindowPerformanceExplorer() {
                   y={y + 4}
                   textAnchor="end"
                   fill="var(--ink-faint)"
-                  fontSize={11}
+                  fontSize={12}
                   fontFamily="IBM Plex Mono, monospace"
                 >
                   {`${Math.round(chart.yReturnMax * tick)}%`}
@@ -103,7 +103,7 @@ export function WindowPerformanceExplorer() {
                   y={y + 4}
                   textAnchor="start"
                   fill="var(--ink-faint)"
-                  fontSize={11}
+                  fontSize={12}
                   fontFamily="IBM Plex Mono, monospace"
                 >
                   {`${(chart.yDdMax * tick).toFixed(1)}%`}
@@ -174,16 +174,16 @@ export function WindowPerformanceExplorer() {
             transform={`translate(14 ${chart.T + chart.plotH / 2}) rotate(-90)`}
             textAnchor="middle"
             fill="var(--ink-faint)"
-            fontSize={11}
+            fontSize={12}
             fontFamily="Inter, sans-serif"
           >
             Net Return (%)
           </text>
           <text
-            transform={`translate(${chart.W - 12} ${chart.T + chart.plotH / 2}) rotate(90)`}
+            transform={`translate(${chart.W - 14} ${chart.T + chart.plotH / 2}) rotate(90)`}
             textAnchor="middle"
             fill="var(--ink-faint)"
-            fontSize={11}
+            fontSize={12}
             fontFamily="Inter, sans-serif"
           >
             MaxDD (%)
