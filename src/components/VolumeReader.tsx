@@ -4,8 +4,12 @@ import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
 import { hrefFor } from "../lib/routes";
 import type { RouteId } from "../lib/types";
+import { splitVolume3Markdown } from "../lib/vol3Markdown";
 import { VOLUME_BY_ID, VOLUMES, type VolumeId } from "../lib/volumes";
 import { Lightbox } from "./Lightbox";
+import { EngineComparisonChart } from "./vol3/EngineComparisonChart";
+import { MonthlyReturnsChart } from "./vol3/MonthlyReturnsChart";
+import { WindowPerformanceExplorer } from "./vol3/WindowPerformanceExplorer";
 
 const CANVAS_URL =
   "https://cursor.com/canvas/store-78fb1975-400e-403b-9bdf-a16a90277bc9/c992cdbd-95ce-433b-a70c-38d040cc7d38";
@@ -30,6 +34,10 @@ export function VolumeReader({ volumeId, onNavigate }: Props) {
   const preparedMarkdown = useMemo(
     () => volume.markdown.replaceAll(CANVAS_URL, "#dashboard"),
     [volume.markdown],
+  );
+  const vol3Segments = useMemo(
+    () => (volumeId === "vol-3" ? splitVolume3Markdown(preparedMarkdown) : null),
+    [preparedMarkdown, volumeId],
   );
 
   const components: Components = {
@@ -78,10 +86,26 @@ export function VolumeReader({ volumeId, onNavigate }: Props) {
         </figcaption>
       </figure>
 
-      <article className="guide-prose mx-auto max-w-[860px]">
-        <ReactMarkdown remarkPlugins={[remarkGfm]} components={components}>
-          {preparedMarkdown}
-        </ReactMarkdown>
+      <article className={`guide-prose mx-auto ${volumeId === "vol-3" ? "max-w-[980px]" : "max-w-[860px]"}`}>
+        {vol3Segments ? (
+          vol3Segments.map((segment, index) =>
+            segment.type === "markdown" ? (
+              <ReactMarkdown key={`md-${index}`} remarkPlugins={[remarkGfm]} components={components}>
+                {segment.text}
+              </ReactMarkdown>
+            ) : segment.id === "windows" ? (
+              <WindowPerformanceExplorer key="chart-windows" />
+            ) : segment.id === "monthly" ? (
+              <MonthlyReturnsChart key="chart-monthly" />
+            ) : (
+              <EngineComparisonChart key="chart-engines" />
+            ),
+          )
+        ) : (
+          <ReactMarkdown remarkPlugins={[remarkGfm]} components={components}>
+            {preparedMarkdown}
+          </ReactMarkdown>
+        )}
       </article>
 
       <nav className="mx-auto grid max-w-[860px] gap-3 sm:grid-cols-2" aria-label="پیمایش جلدها">
