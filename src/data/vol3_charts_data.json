@@ -1,0 +1,2004 @@
+{
+  "base_capital_usd": 2000.0,
+  "coverage": {
+    "E1_stage40_2_10ch": {
+      "total_trades": 1828,
+      "first_entry": "2022-08-29",
+      "last_exit": "2026-12-18",
+      "charts": {
+        "BTCUSD 2h": {
+          "trades": 229,
+          "first_entry": "2022-08-29",
+          "last_exit": "2026-12-17",
+          "risk_pct": 1.5
+        },
+        "EURUSD 15m": {
+          "trades": 207,
+          "first_entry": "2026-03-11",
+          "last_exit": "2026-12-17",
+          "risk_pct": 0.75
+        },
+        "EURUSD 1h": {
+          "trades": 164,
+          "first_entry": "2025-01-16",
+          "last_exit": "2026-12-17",
+          "risk_pct": 1.5
+        },
+        "EURUSD 5m": {
+          "trades": 233,
+          "first_entry": "2026-09-16",
+          "last_exit": "2026-12-18",
+          "risk_pct": 0.75
+        },
+        "NDQUSD 5m": {
+          "trades": 242,
+          "first_entry": "2026-09-09",
+          "last_exit": "2026-12-17",
+          "risk_pct": 0.75
+        },
+        "USDCAD 1h": {
+          "trades": 170,
+          "first_entry": "2025-01-16",
+          "last_exit": "2026-12-17",
+          "risk_pct": 1.5
+        },
+        "XAGUSD 1h": {
+          "trades": 160,
+          "first_entry": "2025-01-17",
+          "last_exit": "2026-12-16",
+          "risk_pct": 1.5
+        },
+        "XAUUSD 15m": {
+          "trades": 224,
+          "first_entry": "2026-02-11",
+          "last_exit": "2026-12-16",
+          "risk_pct": 0.75
+        },
+        "XAUUSD 2h": {
+          "trades": 132,
+          "first_entry": "2023-04-03",
+          "last_exit": "2026-11-23",
+          "risk_pct": 1.5
+        },
+        "XAUUSD 4h": {
+          "trades": 67,
+          "first_entry": "2023-06-20",
+          "last_exit": "2026-11-04",
+          "risk_pct": 1.5
+        }
+      }
+    },
+    "E2_v1_2_4ch_DXYgated": {
+      "total_trades": 313,
+      "first_entry": "2022-07-28",
+      "last_exit": "2026-12-21",
+      "charts": {
+        "DJIUSD 4h": {
+          "trades": 93,
+          "first_entry": "2023-09-20",
+          "last_exit": "2026-11-04",
+          "risk_pct": 0.5
+        },
+        "EURGBP 1D": {
+          "trades": 64,
+          "first_entry": "2022-07-28",
+          "last_exit": "2026-12-21",
+          "risk_pct": 0.5
+        },
+        "NDQUSD 4h": {
+          "trades": 120,
+          "first_entry": "2023-02-21",
+          "last_exit": "2026-11-03",
+          "risk_pct": 0.5
+        },
+        "SPXUSD 4h": {
+          "trades": 36,
+          "first_entry": "2025-10-17",
+          "last_exit": "2026-11-09",
+          "risk_pct": 0.5
+        }
+      }
+    },
+    "E3_v1_2_4ch": {
+      "total_trades": 446,
+      "first_entry": "2011-01-04",
+      "last_exit": "2026-12-16",
+      "charts": {
+        "DXY-1D 3-Pair Core": {
+          "trades": 196,
+          "first_entry": "2020-05-07",
+          "last_exit": "2026-12-16",
+          "risk_pct": 0.5
+        },
+        "USDCHF 4h vs EURUSD": {
+          "trades": 250,
+          "first_entry": "2011-01-04",
+          "last_exit": "2026-12-16",
+          "risk_pct": 0.5
+        }
+      }
+    },
+    "E4_v1_1_5ch_swapfree": {
+      "total_trades": 237,
+      "first_entry": "2020-07-23",
+      "last_exit": "2026-12-22",
+      "charts": {
+        "ADAUSD 1D": {
+          "trades": 43,
+          "first_entry": "2020-09-22",
+          "last_exit": "2026-12-19",
+          "risk_pct": 0.5
+        },
+        "BNBUSD 1D": {
+          "trades": 50,
+          "first_entry": "2020-07-25",
+          "last_exit": "2026-12-22",
+          "risk_pct": 0.5
+        },
+        "BTCUSD 1D": {
+          "trades": 51,
+          "first_entry": "2020-07-23",
+          "last_exit": "2026-11-23",
+          "risk_pct": 0.5
+        },
+        "ETHUSD 1D": {
+          "trades": 44,
+          "first_entry": "2020-07-23",
+          "last_exit": "2026-12-19",
+          "risk_pct": 0.5
+        },
+        "XRPUSD 1D": {
+          "trades": 49,
+          "first_entry": "2020-07-29",
+          "last_exit": "2026-12-09",
+          "risk_pct": 0.5
+        }
+      }
+    },
+    "PORTFOLIO_4E_23ch": {
+      "total_trades": 2824,
+      "first_entry": "2011-01-04",
+      "last_exit": "2026-12-22",
+      "charts": {
+        "ADAUSD 1D": {
+          "trades": 43,
+          "first_entry": "2020-09-22",
+          "last_exit": "2026-12-19",
+          "risk_pct": 0.5
+        },
+        "BNBUSD 1D": {
+          "trades": 50,
+          "first_entry": "2020-07-25",
+          "last_exit": "2026-12-22",
+          "risk_pct": 0.5
+        },
+        "BTCUSD 1D": {
+          "trades": 51,
+          "first_entry": "2020-07-23",
+          "last_exit": "2026-11-23",
+          "risk_pct": 0.5
+        },
+        "BTCUSD 2h": {
+          "trades": 229,
+          "first_entry": "2022-08-29",
+          "last_exit": "2026-12-17",
+          "risk_pct": 1.5
+        },
+        "DJIUSD 4h": {
+          "trades": 93,
+          "first_entry": "2023-09-20",
+          "last_exit": "2026-11-04",
+          "risk_pct": 0.5
+        },
+        "DXY-1D 3-Pair Core": {
+          "trades": 196,
+          "first_entry": "2020-05-07",
+          "last_exit": "2026-12-16",
+          "risk_pct": 0.5
+        },
+        "ETHUSD 1D": {
+          "trades": 44,
+          "first_entry": "2020-07-23",
+          "last_exit": "2026-12-19",
+          "risk_pct": 0.5
+        },
+        "EURGBP 1D": {
+          "trades": 64,
+          "first_entry": "2022-07-28",
+          "last_exit": "2026-12-21",
+          "risk_pct": 0.5
+        },
+        "EURUSD 15m": {
+          "trades": 207,
+          "first_entry": "2026-03-11",
+          "last_exit": "2026-12-17",
+          "risk_pct": 0.75
+        },
+        "EURUSD 1h": {
+          "trades": 164,
+          "first_entry": "2025-01-16",
+          "last_exit": "2026-12-17",
+          "risk_pct": 1.5
+        },
+        "EURUSD 5m": {
+          "trades": 233,
+          "first_entry": "2026-09-16",
+          "last_exit": "2026-12-18",
+          "risk_pct": 0.75
+        },
+        "NDQUSD 4h": {
+          "trades": 120,
+          "first_entry": "2023-02-21",
+          "last_exit": "2026-11-03",
+          "risk_pct": 0.5
+        },
+        "NDQUSD 5m": {
+          "trades": 242,
+          "first_entry": "2026-09-09",
+          "last_exit": "2026-12-17",
+          "risk_pct": 0.75
+        },
+        "SPXUSD 4h": {
+          "trades": 36,
+          "first_entry": "2025-10-17",
+          "last_exit": "2026-11-09",
+          "risk_pct": 0.5
+        },
+        "USDCAD 1h": {
+          "trades": 170,
+          "first_entry": "2025-01-16",
+          "last_exit": "2026-12-17",
+          "risk_pct": 1.5
+        },
+        "USDCHF 4h vs EURUSD": {
+          "trades": 250,
+          "first_entry": "2011-01-04",
+          "last_exit": "2026-12-16",
+          "risk_pct": 0.5
+        },
+        "XAGUSD 1h": {
+          "trades": 160,
+          "first_entry": "2025-01-17",
+          "last_exit": "2026-12-16",
+          "risk_pct": 1.5
+        },
+        "XAUUSD 15m": {
+          "trades": 224,
+          "first_entry": "2026-02-11",
+          "last_exit": "2026-12-16",
+          "risk_pct": 0.75
+        },
+        "XAUUSD 2h": {
+          "trades": 132,
+          "first_entry": "2023-04-03",
+          "last_exit": "2026-11-23",
+          "risk_pct": 1.5
+        },
+        "XAUUSD 4h": {
+          "trades": 67,
+          "first_entry": "2023-06-20",
+          "last_exit": "2026-11-04",
+          "risk_pct": 1.5
+        },
+        "XRPUSD 1D": {
+          "trades": 49,
+          "first_entry": "2020-07-29",
+          "last_exit": "2026-12-09",
+          "risk_pct": 0.5
+        }
+      }
+    }
+  },
+  "windows": {
+    "3M_Oct_Dec_2026": {
+      "label": "2026-10-01 to 2026-12-22 (Oct–Dec 2026; Dec partial through Dec 16–22)",
+      "engines": {
+        "E1_stage40_2_10ch": {
+          "trades": 587,
+          "wins": 247,
+          "losses": 340,
+          "win_rate_pct": 42.08,
+          "net_return_pct": 121.84,
+          "net_usd_on_2000": 2436.88,
+          "net_chart_r": 123.67,
+          "net_port_r": 81.23,
+          "profit_factor": 1.82,
+          "expectancy_chart_r": 0.2107,
+          "expectancy_pct": 0.2076,
+          "avg_win_chart_r": 1.222,
+          "avg_loss_chart_r": 0.524,
+          "payoff_ratio": 2.33,
+          "max_dd_pct": 6.82,
+          "max_dd_usd_on_2000": 136.39,
+          "max_dd_chart_r": 9.09,
+          "max_dd_port_r": 4.55,
+          "first_exit_date": "2026-10-01",
+          "last_exit_date": "2026-12-18"
+        },
+        "E2_v1_2_4ch_DXYgated": {
+          "trades": 21,
+          "wins": 10,
+          "losses": 11,
+          "win_rate_pct": 47.62,
+          "net_return_pct": 0.17,
+          "net_usd_on_2000": 3.48,
+          "net_chart_r": 0.35,
+          "net_port_r": 0.12,
+          "profit_factor": 1.04,
+          "expectancy_chart_r": 0.0166,
+          "expectancy_pct": 0.0083,
+          "avg_win_chart_r": 0.975,
+          "avg_loss_chart_r": 0.855,
+          "payoff_ratio": 1.14,
+          "max_dd_pct": 3.1,
+          "max_dd_usd_on_2000": 61.92,
+          "max_dd_chart_r": 6.19,
+          "max_dd_port_r": 2.06,
+          "first_exit_date": "2026-10-02",
+          "last_exit_date": "2026-12-21"
+        },
+        "E3_v1_2_4ch": {
+          "trades": 11,
+          "wins": 4,
+          "losses": 7,
+          "win_rate_pct": 36.36,
+          "net_return_pct": -1.63,
+          "net_usd_on_2000": -32.67,
+          "net_chart_r": -3.27,
+          "net_port_r": -1.09,
+          "profit_factor": 0.36,
+          "expectancy_chart_r": -0.297,
+          "expectancy_pct": -0.1485,
+          "avg_win_chart_r": 0.455,
+          "avg_loss_chart_r": 0.727,
+          "payoff_ratio": 0.63,
+          "max_dd_pct": 1.63,
+          "max_dd_usd_on_2000": 32.67,
+          "max_dd_chart_r": 3.27,
+          "max_dd_port_r": 1.09,
+          "first_exit_date": "2026-10-02",
+          "last_exit_date": "2026-12-16"
+        },
+        "E4_v1_1_5ch_swapfree": {
+          "trades": 8,
+          "wins": 5,
+          "losses": 3,
+          "win_rate_pct": 62.5,
+          "net_return_pct": 4.86,
+          "net_usd_on_2000": 97.18,
+          "net_chart_r": 9.72,
+          "net_port_r": 3.24,
+          "profit_factor": 5.73,
+          "expectancy_chart_r": 1.2147,
+          "expectancy_pct": 0.6074,
+          "avg_win_chart_r": 2.355,
+          "avg_loss_chart_r": 0.685,
+          "payoff_ratio": 3.44,
+          "max_dd_pct": 1.03,
+          "max_dd_usd_on_2000": 20.56,
+          "max_dd_chart_r": 2.06,
+          "max_dd_port_r": 0.69,
+          "first_exit_date": "2026-10-08",
+          "last_exit_date": "2026-12-22"
+        },
+        "E4_v1_1_5ch_swap005_stress": {
+          "trades": 8,
+          "wins": 5,
+          "losses": 3,
+          "win_rate_pct": 62.5,
+          "net_return_pct": 4.42,
+          "net_usd_on_2000": 88.41,
+          "net_chart_r": 8.84,
+          "net_port_r": 2.95,
+          "profit_factor": 4.94,
+          "expectancy_chart_r": 1.1052,
+          "expectancy_pct": 0.5526,
+          "avg_win_chart_r": 2.217,
+          "avg_loss_chart_r": 0.747,
+          "payoff_ratio": 2.97,
+          "max_dd_pct": 1.12,
+          "max_dd_usd_on_2000": 22.42,
+          "max_dd_chart_r": 2.24,
+          "max_dd_port_r": 0.75,
+          "first_exit_date": "2026-10-08",
+          "last_exit_date": "2026-12-22"
+        },
+        "PORTFOLIO_4E_23ch": {
+          "trades": 627,
+          "wins": 266,
+          "losses": 361,
+          "win_rate_pct": 42.42,
+          "net_return_pct": 125.24,
+          "net_usd_on_2000": 2504.87,
+          "net_chart_r": 130.47,
+          "net_port_r": 83.5,
+          "profit_factor": 1.79,
+          "expectancy_chart_r": 0.2081,
+          "expectancy_pct": 0.1998,
+          "avg_win_chart_r": 1.222,
+          "avg_loss_chart_r": 0.539,
+          "payoff_ratio": 2.27,
+          "max_dd_pct": 7.54,
+          "max_dd_usd_on_2000": 150.79,
+          "max_dd_chart_r": 10.97,
+          "max_dd_port_r": 5.03,
+          "first_exit_date": "2026-10-01",
+          "last_exit_date": "2026-12-22"
+        }
+      }
+    },
+    "6M_Jul_Dec_2026": {
+      "label": "2026-07-01 to 2026-12-22 (Jul–Dec 2026; Dec partial through Dec 16–22)",
+      "engines": {
+        "E1_stage40_2_10ch": {
+          "trades": 887,
+          "wins": 379,
+          "losses": 508,
+          "win_rate_pct": 42.73,
+          "net_return_pct": 155.23,
+          "net_usd_on_2000": 3104.56,
+          "net_chart_r": 164.16,
+          "net_port_r": 103.49,
+          "profit_factor": 1.64,
+          "expectancy_chart_r": 0.1851,
+          "expectancy_pct": 0.175,
+          "avg_win_chart_r": 1.155,
+          "avg_loss_chart_r": 0.539,
+          "payoff_ratio": 2.14,
+          "max_dd_pct": 11.13,
+          "max_dd_usd_on_2000": 222.53,
+          "max_dd_chart_r": 10.71,
+          "max_dd_port_r": 7.42,
+          "first_exit_date": "2026-07-01",
+          "last_exit_date": "2026-12-18"
+        },
+        "E2_v1_2_4ch_DXYgated": {
+          "trades": 53,
+          "wins": 31,
+          "losses": 22,
+          "win_rate_pct": 58.49,
+          "net_return_pct": 5.19,
+          "net_usd_on_2000": 103.76,
+          "net_chart_r": 10.38,
+          "net_port_r": 3.46,
+          "profit_factor": 1.57,
+          "expectancy_chart_r": 0.1958,
+          "expectancy_pct": 0.0979,
+          "avg_win_chart_r": 0.921,
+          "avg_loss_chart_r": 0.827,
+          "payoff_ratio": 1.11,
+          "max_dd_pct": 3.1,
+          "max_dd_usd_on_2000": 61.92,
+          "max_dd_chart_r": 6.19,
+          "max_dd_port_r": 2.06,
+          "first_exit_date": "2026-07-06",
+          "last_exit_date": "2026-12-21"
+        },
+        "E3_v1_2_4ch": {
+          "trades": 25,
+          "wins": 12,
+          "losses": 13,
+          "win_rate_pct": 48.0,
+          "net_return_pct": 1.35,
+          "net_usd_on_2000": 27.01,
+          "net_chart_r": 2.7,
+          "net_port_r": 0.9,
+          "profit_factor": 1.31,
+          "expectancy_chart_r": 0.108,
+          "expectancy_pct": 0.054,
+          "avg_win_chart_r": 0.951,
+          "avg_loss_chart_r": 0.67,
+          "payoff_ratio": 1.42,
+          "max_dd_pct": 1.63,
+          "max_dd_usd_on_2000": 32.67,
+          "max_dd_chart_r": 3.27,
+          "max_dd_port_r": 1.09,
+          "first_exit_date": "2026-07-01",
+          "last_exit_date": "2026-12-16"
+        },
+        "E4_v1_1_5ch_swapfree": {
+          "trades": 14,
+          "wins": 8,
+          "losses": 6,
+          "win_rate_pct": 57.14,
+          "net_return_pct": 5.18,
+          "net_usd_on_2000": 103.56,
+          "net_chart_r": 10.36,
+          "net_port_r": 3.45,
+          "profit_factor": 3.43,
+          "expectancy_chart_r": 0.7397,
+          "expectancy_pct": 0.3699,
+          "avg_win_chart_r": 1.827,
+          "avg_loss_chart_r": 0.711,
+          "payoff_ratio": 2.57,
+          "max_dd_pct": 1.1,
+          "max_dd_usd_on_2000": 22.08,
+          "max_dd_chart_r": 2.21,
+          "max_dd_port_r": 0.74,
+          "first_exit_date": "2026-07-03",
+          "last_exit_date": "2026-12-22"
+        },
+        "E4_v1_1_5ch_swap005_stress": {
+          "trades": 14,
+          "wins": 8,
+          "losses": 6,
+          "win_rate_pct": 57.14,
+          "net_return_pct": 4.39,
+          "net_usd_on_2000": 87.85,
+          "net_chart_r": 8.79,
+          "net_port_r": 2.93,
+          "profit_factor": 2.92,
+          "expectancy_chart_r": 0.6275,
+          "expectancy_pct": 0.3138,
+          "avg_win_chart_r": 1.671,
+          "avg_loss_chart_r": 0.764,
+          "payoff_ratio": 2.19,
+          "max_dd_pct": 1.17,
+          "max_dd_usd_on_2000": 23.43,
+          "max_dd_chart_r": 2.34,
+          "max_dd_port_r": 0.78,
+          "first_exit_date": "2026-07-03",
+          "last_exit_date": "2026-12-22"
+        },
+        "PORTFOLIO_4E_23ch": {
+          "trades": 979,
+          "wins": 430,
+          "losses": 549,
+          "win_rate_pct": 43.92,
+          "net_return_pct": 166.94,
+          "net_usd_on_2000": 3338.9,
+          "net_chart_r": 187.6,
+          "net_port_r": 111.3,
+          "profit_factor": 1.65,
+          "expectancy_chart_r": 0.1916,
+          "expectancy_pct": 0.1705,
+          "avg_win_chart_r": 1.145,
+          "avg_loss_chart_r": 0.555,
+          "payoff_ratio": 2.06,
+          "max_dd_pct": 11.37,
+          "max_dd_usd_on_2000": 227.38,
+          "max_dd_chart_r": 10.97,
+          "max_dd_port_r": 7.58,
+          "first_exit_date": "2026-07-01",
+          "last_exit_date": "2026-12-22"
+        }
+      }
+    },
+    "1Y_2026": {
+      "label": "2026-01-01 to 2026-12-22 (Full Year 2026; Dec partial through Dec 16–22)",
+      "engines": {
+        "E1_stage40_2_10ch": {
+          "trades": 1239,
+          "wins": 534,
+          "losses": 705,
+          "win_rate_pct": 43.1,
+          "net_return_pct": 231.45,
+          "net_usd_on_2000": 4629.07,
+          "net_chart_r": 233.39,
+          "net_port_r": 154.3,
+          "profit_factor": 1.66,
+          "expectancy_chart_r": 0.1884,
+          "expectancy_pct": 0.1868,
+          "avg_win_chart_r": 1.132,
+          "avg_loss_chart_r": 0.527,
+          "payoff_ratio": 2.15,
+          "max_dd_pct": 11.82,
+          "max_dd_usd_on_2000": 236.39,
+          "max_dd_chart_r": 10.71,
+          "max_dd_port_r": 7.88,
+          "first_exit_date": "2026-01-02",
+          "last_exit_date": "2026-12-18"
+        },
+        "E2_v1_2_4ch_DXYgated": {
+          "trades": 100,
+          "wins": 59,
+          "losses": 41,
+          "win_rate_pct": 59.0,
+          "net_return_pct": 11.47,
+          "net_usd_on_2000": 229.47,
+          "net_chart_r": 22.95,
+          "net_port_r": 7.65,
+          "profit_factor": 1.64,
+          "expectancy_chart_r": 0.2295,
+          "expectancy_pct": 0.1147,
+          "avg_win_chart_r": 0.994,
+          "avg_loss_chart_r": 0.871,
+          "payoff_ratio": 1.14,
+          "max_dd_pct": 3.1,
+          "max_dd_usd_on_2000": 61.92,
+          "max_dd_chart_r": 6.19,
+          "max_dd_port_r": 2.06,
+          "first_exit_date": "2026-01-02",
+          "last_exit_date": "2026-12-21"
+        },
+        "E3_v1_2_4ch": {
+          "trades": 43,
+          "wins": 27,
+          "losses": 16,
+          "win_rate_pct": 62.79,
+          "net_return_pct": 5.41,
+          "net_usd_on_2000": 108.21,
+          "net_chart_r": 10.82,
+          "net_port_r": 3.61,
+          "profit_factor": 1.99,
+          "expectancy_chart_r": 0.2516,
+          "expectancy_pct": 0.1258,
+          "avg_win_chart_r": 0.807,
+          "avg_loss_chart_r": 0.686,
+          "payoff_ratio": 1.18,
+          "max_dd_pct": 1.63,
+          "max_dd_usd_on_2000": 32.67,
+          "max_dd_chart_r": 3.27,
+          "max_dd_port_r": 1.09,
+          "first_exit_date": "2026-01-08",
+          "last_exit_date": "2026-12-16"
+        },
+        "E4_v1_1_5ch_swapfree": {
+          "trades": 31,
+          "wins": 17,
+          "losses": 14,
+          "win_rate_pct": 54.84,
+          "net_return_pct": 10.69,
+          "net_usd_on_2000": 213.75,
+          "net_chart_r": 21.37,
+          "net_port_r": 7.12,
+          "profit_factor": 3.31,
+          "expectancy_chart_r": 0.6895,
+          "expectancy_pct": 0.3448,
+          "avg_win_chart_r": 1.802,
+          "avg_loss_chart_r": 0.662,
+          "payoff_ratio": 2.72,
+          "max_dd_pct": 1.1,
+          "max_dd_usd_on_2000": 22.08,
+          "max_dd_chart_r": 2.21,
+          "max_dd_port_r": 0.74,
+          "first_exit_date": "2026-01-02",
+          "last_exit_date": "2026-12-22"
+        },
+        "E4_v1_1_5ch_swap005_stress": {
+          "trades": 31,
+          "wins": 17,
+          "losses": 14,
+          "win_rate_pct": 54.84,
+          "net_return_pct": 9.11,
+          "net_usd_on_2000": 182.28,
+          "net_chart_r": 18.23,
+          "net_port_r": 6.08,
+          "profit_factor": 2.81,
+          "expectancy_chart_r": 0.588,
+          "expectancy_pct": 0.294,
+          "avg_win_chart_r": 1.665,
+          "avg_loss_chart_r": 0.72,
+          "payoff_ratio": 2.31,
+          "max_dd_pct": 1.17,
+          "max_dd_usd_on_2000": 23.43,
+          "max_dd_chart_r": 2.34,
+          "max_dd_port_r": 0.78,
+          "first_exit_date": "2026-01-02",
+          "last_exit_date": "2026-12-22"
+        },
+        "PORTFOLIO_4E_23ch": {
+          "trades": 1413,
+          "wins": 637,
+          "losses": 776,
+          "win_rate_pct": 45.08,
+          "net_return_pct": 259.02,
+          "net_usd_on_2000": 5180.49,
+          "net_chart_r": 288.53,
+          "net_port_r": 172.68,
+          "profit_factor": 1.68,
+          "expectancy_chart_r": 0.2042,
+          "expectancy_pct": 0.1833,
+          "avg_win_chart_r": 1.124,
+          "avg_loss_chart_r": 0.551,
+          "payoff_ratio": 2.04,
+          "max_dd_pct": 11.83,
+          "max_dd_usd_on_2000": 236.55,
+          "max_dd_chart_r": 10.97,
+          "max_dd_port_r": 7.89,
+          "first_exit_date": "2026-01-02",
+          "last_exit_date": "2026-12-22"
+        }
+      }
+    },
+    "2Y_Common_2025_2026": {
+      "label": "2025-01-01 to 2026-12-22 (24-month common 4-engine overlap)",
+      "engines": {
+        "E1_stage40_2_10ch": {
+          "trades": 1615,
+          "wins": 708,
+          "losses": 907,
+          "win_rate_pct": 43.84,
+          "net_return_pct": 318.86,
+          "net_usd_on_2000": 6377.16,
+          "net_chart_r": 291.66,
+          "net_port_r": 212.57,
+          "profit_factor": 1.62,
+          "expectancy_chart_r": 0.1806,
+          "expectancy_pct": 0.1974,
+          "avg_win_chart_r": 1.09,
+          "avg_loss_chart_r": 0.529,
+          "payoff_ratio": 2.06,
+          "max_dd_pct": 17.07,
+          "max_dd_usd_on_2000": 341.39,
+          "max_dd_chart_r": 11.38,
+          "max_dd_port_r": 11.38,
+          "first_exit_date": "2025-01-02",
+          "last_exit_date": "2026-12-18"
+        },
+        "E2_v1_2_4ch_DXYgated": {
+          "trades": 172,
+          "wins": 105,
+          "losses": 67,
+          "win_rate_pct": 61.05,
+          "net_return_pct": 20.3,
+          "net_usd_on_2000": 406.06,
+          "net_chart_r": 40.61,
+          "net_port_r": 13.54,
+          "profit_factor": 1.66,
+          "expectancy_chart_r": 0.2361,
+          "expectancy_pct": 0.118,
+          "avg_win_chart_r": 0.977,
+          "avg_loss_chart_r": 0.925,
+          "payoff_ratio": 1.06,
+          "max_dd_pct": 3.1,
+          "max_dd_usd_on_2000": 61.92,
+          "max_dd_chart_r": 6.19,
+          "max_dd_port_r": 2.06,
+          "first_exit_date": "2025-01-02",
+          "last_exit_date": "2026-12-21"
+        },
+        "E3_v1_2_4ch": {
+          "trades": 85,
+          "wins": 54,
+          "losses": 31,
+          "win_rate_pct": 63.53,
+          "net_return_pct": 7.01,
+          "net_usd_on_2000": 140.12,
+          "net_chart_r": 14.01,
+          "net_port_r": 4.67,
+          "profit_factor": 1.68,
+          "expectancy_chart_r": 0.1648,
+          "expectancy_pct": 0.0824,
+          "avg_win_chart_r": 0.642,
+          "avg_loss_chart_r": 0.666,
+          "payoff_ratio": 0.96,
+          "max_dd_pct": 1.63,
+          "max_dd_usd_on_2000": 32.67,
+          "max_dd_chart_r": 3.27,
+          "max_dd_port_r": 1.09,
+          "first_exit_date": "2025-01-19",
+          "last_exit_date": "2026-12-16"
+        },
+        "E4_v1_1_5ch_swapfree": {
+          "trades": 67,
+          "wins": 31,
+          "losses": 36,
+          "win_rate_pct": 46.27,
+          "net_return_pct": 11.86,
+          "net_usd_on_2000": 237.29,
+          "net_chart_r": 23.73,
+          "net_port_r": 7.91,
+          "profit_factor": 2.02,
+          "expectancy_chart_r": 0.3542,
+          "expectancy_pct": 0.1771,
+          "avg_win_chart_r": 1.518,
+          "avg_loss_chart_r": 0.648,
+          "payoff_ratio": 2.34,
+          "max_dd_pct": 2.74,
+          "max_dd_usd_on_2000": 54.82,
+          "max_dd_chart_r": 5.48,
+          "max_dd_port_r": 1.83,
+          "first_exit_date": "2025-01-27",
+          "last_exit_date": "2026-12-22"
+        },
+        "E4_v1_1_5ch_swap005_stress": {
+          "trades": 67,
+          "wins": 30,
+          "losses": 37,
+          "win_rate_pct": 44.78,
+          "net_return_pct": 9.03,
+          "net_usd_on_2000": 180.69,
+          "net_chart_r": 18.07,
+          "net_port_r": 6.02,
+          "profit_factor": 1.72,
+          "expectancy_chart_r": 0.2697,
+          "expectancy_pct": 0.1348,
+          "avg_win_chart_r": 1.436,
+          "avg_loss_chart_r": 0.676,
+          "payoff_ratio": 2.12,
+          "max_dd_pct": 3.35,
+          "max_dd_usd_on_2000": 66.94,
+          "max_dd_chart_r": 6.69,
+          "max_dd_port_r": 2.23,
+          "first_exit_date": "2025-01-27",
+          "last_exit_date": "2026-12-22"
+        },
+        "PORTFOLIO_4E_23ch": {
+          "trades": 1939,
+          "wins": 898,
+          "losses": 1041,
+          "win_rate_pct": 46.31,
+          "net_return_pct": 358.03,
+          "net_usd_on_2000": 7160.63,
+          "net_chart_r": 370.01,
+          "net_port_r": 238.69,
+          "profit_factor": 1.63,
+          "expectancy_chart_r": 0.1908,
+          "expectancy_pct": 0.1846,
+          "avg_win_chart_r": 1.064,
+          "avg_loss_chart_r": 0.563,
+          "payoff_ratio": 1.89,
+          "max_dd_pct": 16.02,
+          "max_dd_usd_on_2000": 320.36,
+          "max_dd_chart_r": 11.85,
+          "max_dd_port_r": 10.68,
+          "first_exit_date": "2025-01-02",
+          "last_exit_date": "2026-12-22"
+        }
+      }
+    }
+  },
+  "monthly_2025_2026": {
+    "E1_stage40_2_10ch": {
+      "total_months": 24,
+      "positive_months": 21,
+      "negative_months": 3,
+      "flat_zero_trade_months": 0,
+      "has_negative_month": true,
+      "negative_month_list": [
+        {
+          "month": "2025-01",
+          "return_pct": -0.75
+        },
+        {
+          "month": "2025-05",
+          "return_pct": -6.8
+        },
+        {
+          "month": "2026-07",
+          "return_pct": -5.68
+        }
+      ],
+      "best_month": {
+        "month": "2026-11",
+        "return_pct": 60.66
+      },
+      "worst_month": {
+        "month": "2025-05",
+        "return_pct": -6.8
+      },
+      "months": {
+        "2025-01": {
+          "return_pct": -0.75,
+          "usd_on_2000": -15.0,
+          "trades": 54
+        },
+        "2025-02": {
+          "return_pct": 12.89,
+          "usd_on_2000": 257.79,
+          "trades": 33
+        },
+        "2025-03": {
+          "return_pct": 5.48,
+          "usd_on_2000": 109.68,
+          "trades": 23
+        },
+        "2025-04": {
+          "return_pct": 18.64,
+          "usd_on_2000": 372.7,
+          "trades": 29
+        },
+        "2025-05": {
+          "return_pct": -6.8,
+          "usd_on_2000": -136.05,
+          "trades": 30
+        },
+        "2025-06": {
+          "return_pct": 9.57,
+          "usd_on_2000": 191.38,
+          "trades": 31
+        },
+        "2025-07": {
+          "return_pct": 10.63,
+          "usd_on_2000": 212.64,
+          "trades": 28
+        },
+        "2025-08": {
+          "return_pct": 1.77,
+          "usd_on_2000": 35.44,
+          "trades": 29
+        },
+        "2025-09": {
+          "return_pct": 10.63,
+          "usd_on_2000": 212.52,
+          "trades": 28
+        },
+        "2025-10": {
+          "return_pct": 4.67,
+          "usd_on_2000": 93.45,
+          "trades": 34
+        },
+        "2025-11": {
+          "return_pct": 9.7,
+          "usd_on_2000": 193.94,
+          "trades": 32
+        },
+        "2025-12": {
+          "return_pct": 10.98,
+          "usd_on_2000": 219.61,
+          "trades": 25
+        },
+        "2026-01": {
+          "return_pct": 7.56,
+          "usd_on_2000": 151.26,
+          "trades": 33
+        },
+        "2026-02": {
+          "return_pct": 11.17,
+          "usd_on_2000": 223.42,
+          "trades": 39
+        },
+        "2026-03": {
+          "return_pct": 5.52,
+          "usd_on_2000": 110.31,
+          "trades": 75
+        },
+        "2026-04": {
+          "return_pct": 1.99,
+          "usd_on_2000": 39.88,
+          "trades": 62
+        },
+        "2026-05": {
+          "return_pct": 2.66,
+          "usd_on_2000": 53.27,
+          "trades": 79
+        },
+        "2026-06": {
+          "return_pct": 47.32,
+          "usd_on_2000": 946.36,
+          "trades": 64
+        },
+        "2026-07": {
+          "return_pct": -5.68,
+          "usd_on_2000": -113.54,
+          "trades": 85
+        },
+        "2026-08": {
+          "return_pct": 18.32,
+          "usd_on_2000": 366.32,
+          "trades": 73
+        },
+        "2026-09": {
+          "return_pct": 20.74,
+          "usd_on_2000": 414.89,
+          "trades": 142
+        },
+        "2026-10": {
+          "return_pct": 41.38,
+          "usd_on_2000": 827.64,
+          "trades": 221
+        },
+        "2026-11": {
+          "return_pct": 60.66,
+          "usd_on_2000": 1213.23,
+          "trades": 207
+        },
+        "2026-12": {
+          "return_pct": 19.8,
+          "usd_on_2000": 396.02,
+          "trades": 159
+        }
+      }
+    },
+    "E2_v1_2_4ch_DXYgated": {
+      "total_months": 24,
+      "positive_months": 17,
+      "negative_months": 7,
+      "flat_zero_trade_months": 0,
+      "has_negative_month": true,
+      "negative_month_list": [
+        {
+          "month": "2025-04",
+          "return_pct": -0.36
+        },
+        {
+          "month": "2025-05",
+          "return_pct": -1.2
+        },
+        {
+          "month": "2025-08",
+          "return_pct": -0.36
+        },
+        {
+          "month": "2026-04",
+          "return_pct": -1.44
+        },
+        {
+          "month": "2026-08",
+          "return_pct": -0.02
+        },
+        {
+          "month": "2026-10",
+          "return_pct": -1.95
+        },
+        {
+          "month": "2026-12",
+          "return_pct": -0.96
+        }
+      ],
+      "best_month": {
+        "month": "2026-07",
+        "return_pct": 3.81
+      },
+      "worst_month": {
+        "month": "2026-10",
+        "return_pct": -1.95
+      },
+      "months": {
+        "2025-01": {
+          "return_pct": 0.97,
+          "usd_on_2000": 19.44,
+          "trades": 9
+        },
+        "2025-02": {
+          "return_pct": 0.87,
+          "usd_on_2000": 17.39,
+          "trades": 9
+        },
+        "2025-03": {
+          "return_pct": 0.47,
+          "usd_on_2000": 9.46,
+          "trades": 4
+        },
+        "2025-04": {
+          "return_pct": -0.36,
+          "usd_on_2000": -7.15,
+          "trades": 2
+        },
+        "2025-05": {
+          "return_pct": -1.2,
+          "usd_on_2000": -24.09,
+          "trades": 4
+        },
+        "2025-06": {
+          "return_pct": 0.37,
+          "usd_on_2000": 7.31,
+          "trades": 5
+        },
+        "2025-07": {
+          "return_pct": 0.88,
+          "usd_on_2000": 17.63,
+          "trades": 4
+        },
+        "2025-08": {
+          "return_pct": -0.36,
+          "usd_on_2000": -7.11,
+          "trades": 4
+        },
+        "2025-09": {
+          "return_pct": 2.58,
+          "usd_on_2000": 51.66,
+          "trades": 6
+        },
+        "2025-10": {
+          "return_pct": 0.8,
+          "usd_on_2000": 15.97,
+          "trades": 5
+        },
+        "2025-11": {
+          "return_pct": 1.17,
+          "usd_on_2000": 23.47,
+          "trades": 14
+        },
+        "2025-12": {
+          "return_pct": 2.63,
+          "usd_on_2000": 52.62,
+          "trades": 6
+        },
+        "2026-01": {
+          "return_pct": 1.05,
+          "usd_on_2000": 21.04,
+          "trades": 8
+        },
+        "2026-02": {
+          "return_pct": 2.14,
+          "usd_on_2000": 42.72,
+          "trades": 13
+        },
+        "2026-03": {
+          "return_pct": 1.64,
+          "usd_on_2000": 32.75,
+          "trades": 7
+        },
+        "2026-04": {
+          "return_pct": -1.44,
+          "usd_on_2000": -28.74,
+          "trades": 4
+        },
+        "2026-05": {
+          "return_pct": 1.73,
+          "usd_on_2000": 34.65,
+          "trades": 3
+        },
+        "2026-06": {
+          "return_pct": 1.16,
+          "usd_on_2000": 23.29,
+          "trades": 12
+        },
+        "2026-07": {
+          "return_pct": 3.81,
+          "usd_on_2000": 76.24,
+          "trades": 12
+        },
+        "2026-08": {
+          "return_pct": -0.02,
+          "usd_on_2000": -0.4,
+          "trades": 8
+        },
+        "2026-09": {
+          "return_pct": 1.22,
+          "usd_on_2000": 24.44,
+          "trades": 12
+        },
+        "2026-10": {
+          "return_pct": -1.95,
+          "usd_on_2000": -39.08,
+          "trades": 12
+        },
+        "2026-11": {
+          "return_pct": 3.09,
+          "usd_on_2000": 61.84,
+          "trades": 7
+        },
+        "2026-12": {
+          "return_pct": -0.96,
+          "usd_on_2000": -19.29,
+          "trades": 2
+        }
+      }
+    },
+    "E3_v1_2_4ch": {
+      "total_months": 24,
+      "positive_months": 14,
+      "negative_months": 10,
+      "flat_zero_trade_months": 0,
+      "has_negative_month": true,
+      "negative_month_list": [
+        {
+          "month": "2025-04",
+          "return_pct": -0.75
+        },
+        {
+          "month": "2025-05",
+          "return_pct": -0.15
+        },
+        {
+          "month": "2025-07",
+          "return_pct": -0.23
+        },
+        {
+          "month": "2025-08",
+          "return_pct": -0.24
+        },
+        {
+          "month": "2025-12",
+          "return_pct": -1.16
+        },
+        {
+          "month": "2026-03",
+          "return_pct": -0.14
+        },
+        {
+          "month": "2026-06",
+          "return_pct": -0.52
+        },
+        {
+          "month": "2026-07",
+          "return_pct": -0.2
+        },
+        {
+          "month": "2026-10",
+          "return_pct": -1.05
+        },
+        {
+          "month": "2026-12",
+          "return_pct": -0.78
+        }
+      ],
+      "best_month": {
+        "month": "2026-08",
+        "return_pct": 2.18
+      },
+      "worst_month": {
+        "month": "2025-12",
+        "return_pct": -1.16
+      },
+      "months": {
+        "2025-01": {
+          "return_pct": 0.21,
+          "usd_on_2000": 4.2,
+          "trades": 1
+        },
+        "2025-02": {
+          "return_pct": 0.71,
+          "usd_on_2000": 14.23,
+          "trades": 4
+        },
+        "2025-03": {
+          "return_pct": 0.85,
+          "usd_on_2000": 16.96,
+          "trades": 4
+        },
+        "2025-04": {
+          "return_pct": -0.75,
+          "usd_on_2000": -14.98,
+          "trades": 4
+        },
+        "2025-05": {
+          "return_pct": -0.15,
+          "usd_on_2000": -2.91,
+          "trades": 4
+        },
+        "2025-06": {
+          "return_pct": 1.22,
+          "usd_on_2000": 24.49,
+          "trades": 2
+        },
+        "2025-07": {
+          "return_pct": -0.23,
+          "usd_on_2000": -4.67,
+          "trades": 4
+        },
+        "2025-08": {
+          "return_pct": -0.24,
+          "usd_on_2000": -4.72,
+          "trades": 4
+        },
+        "2025-09": {
+          "return_pct": 0.15,
+          "usd_on_2000": 3.09,
+          "trades": 2
+        },
+        "2025-10": {
+          "return_pct": 0.35,
+          "usd_on_2000": 7.0,
+          "trades": 6
+        },
+        "2025-11": {
+          "return_pct": 0.62,
+          "usd_on_2000": 12.45,
+          "trades": 2
+        },
+        "2025-12": {
+          "return_pct": -1.16,
+          "usd_on_2000": -23.23,
+          "trades": 5
+        },
+        "2026-01": {
+          "return_pct": 2.16,
+          "usd_on_2000": 43.25,
+          "trades": 5
+        },
+        "2026-02": {
+          "return_pct": 0.89,
+          "usd_on_2000": 17.89,
+          "trades": 4
+        },
+        "2026-03": {
+          "return_pct": -0.14,
+          "usd_on_2000": -2.85,
+          "trades": 3
+        },
+        "2026-04": {
+          "return_pct": 1.18,
+          "usd_on_2000": 23.58,
+          "trades": 3
+        },
+        "2026-05": {
+          "return_pct": 0.49,
+          "usd_on_2000": 9.71,
+          "trades": 2
+        },
+        "2026-06": {
+          "return_pct": -0.52,
+          "usd_on_2000": -10.39,
+          "trades": 1
+        },
+        "2026-07": {
+          "return_pct": -0.2,
+          "usd_on_2000": -4.01,
+          "trades": 6
+        },
+        "2026-08": {
+          "return_pct": 2.18,
+          "usd_on_2000": 43.52,
+          "trades": 4
+        },
+        "2026-09": {
+          "return_pct": 1.01,
+          "usd_on_2000": 20.17,
+          "trades": 4
+        },
+        "2026-10": {
+          "return_pct": -1.05,
+          "usd_on_2000": -20.97,
+          "trades": 5
+        },
+        "2026-11": {
+          "return_pct": 0.19,
+          "usd_on_2000": 3.85,
+          "trades": 3
+        },
+        "2026-12": {
+          "return_pct": -0.78,
+          "usd_on_2000": -15.56,
+          "trades": 3
+        }
+      }
+    },
+    "E4_v1_1_5ch_swapfree": {
+      "total_months": 24,
+      "positive_months": 11,
+      "negative_months": 13,
+      "flat_zero_trade_months": 0,
+      "has_negative_month": true,
+      "negative_month_list": [
+        {
+          "month": "2025-02",
+          "return_pct": -0.36
+        },
+        {
+          "month": "2025-03",
+          "return_pct": -0.77
+        },
+        {
+          "month": "2025-04",
+          "return_pct": -0.47
+        },
+        {
+          "month": "2025-05",
+          "return_pct": -0.4
+        },
+        {
+          "month": "2025-06",
+          "return_pct": -0.26
+        },
+        {
+          "month": "2025-10",
+          "return_pct": -1.09
+        },
+        {
+          "month": "2025-11",
+          "return_pct": -0.02
+        },
+        {
+          "month": "2026-01",
+          "return_pct": -0.92
+        },
+        {
+          "month": "2026-04",
+          "return_pct": -0.5
+        },
+        {
+          "month": "2026-05",
+          "return_pct": -0.15
+        },
+        {
+          "month": "2026-07",
+          "return_pct": -0.84
+        },
+        {
+          "month": "2026-08",
+          "return_pct": -0.26
+        },
+        {
+          "month": "2026-10",
+          "return_pct": -0.66
+        }
+      ],
+      "best_month": {
+        "month": "2026-12",
+        "return_pct": 4.96
+      },
+      "worst_month": {
+        "month": "2025-10",
+        "return_pct": -1.09
+      },
+      "months": {
+        "2025-01": {
+          "return_pct": 0.17,
+          "usd_on_2000": 3.32,
+          "trades": 1
+        },
+        "2025-02": {
+          "return_pct": -0.36,
+          "usd_on_2000": -7.19,
+          "trades": 3
+        },
+        "2025-03": {
+          "return_pct": -0.77,
+          "usd_on_2000": -15.49,
+          "trades": 2
+        },
+        "2025-04": {
+          "return_pct": -0.47,
+          "usd_on_2000": -9.48,
+          "trades": 5
+        },
+        "2025-05": {
+          "return_pct": -0.4,
+          "usd_on_2000": -7.97,
+          "trades": 2
+        },
+        "2025-06": {
+          "return_pct": -0.26,
+          "usd_on_2000": -5.12,
+          "trades": 5
+        },
+        "2025-07": {
+          "return_pct": 3.46,
+          "usd_on_2000": 69.13,
+          "trades": 6
+        },
+        "2025-08": {
+          "return_pct": 0.28,
+          "usd_on_2000": 5.6,
+          "trades": 3
+        },
+        "2025-09": {
+          "return_pct": 0.09,
+          "usd_on_2000": 1.74,
+          "trades": 2
+        },
+        "2025-10": {
+          "return_pct": -1.09,
+          "usd_on_2000": -21.81,
+          "trades": 3
+        },
+        "2025-11": {
+          "return_pct": -0.02,
+          "usd_on_2000": -0.48,
+          "trades": 1
+        },
+        "2025-12": {
+          "return_pct": 0.56,
+          "usd_on_2000": 11.3,
+          "trades": 3
+        },
+        "2026-01": {
+          "return_pct": -0.92,
+          "usd_on_2000": -18.46,
+          "trades": 4
+        },
+        "2026-02": {
+          "return_pct": 3.33,
+          "usd_on_2000": 66.58,
+          "trades": 5
+        },
+        "2026-03": {
+          "return_pct": 0.71,
+          "usd_on_2000": 14.2,
+          "trades": 1
+        },
+        "2026-04": {
+          "return_pct": -0.5,
+          "usd_on_2000": -10.07,
+          "trades": 1
+        },
+        "2026-05": {
+          "return_pct": -0.15,
+          "usd_on_2000": -3.0,
+          "trades": 1
+        },
+        "2026-06": {
+          "return_pct": 3.05,
+          "usd_on_2000": 60.94,
+          "trades": 5
+        },
+        "2026-07": {
+          "return_pct": -0.84,
+          "usd_on_2000": -16.89,
+          "trades": 2
+        },
+        "2026-08": {
+          "return_pct": -0.26,
+          "usd_on_2000": -5.19,
+          "trades": 1
+        },
+        "2026-09": {
+          "return_pct": 1.42,
+          "usd_on_2000": 28.46,
+          "trades": 3
+        },
+        "2026-10": {
+          "return_pct": -0.66,
+          "usd_on_2000": -13.14,
+          "trades": 2
+        },
+        "2026-11": {
+          "return_pct": 0.56,
+          "usd_on_2000": 11.13,
+          "trades": 2
+        },
+        "2026-12": {
+          "return_pct": 4.96,
+          "usd_on_2000": 99.19,
+          "trades": 4
+        }
+      }
+    },
+    "E4_v1_1_5ch_swap005_stress": {
+      "total_months": 24,
+      "positive_months": 11,
+      "negative_months": 13,
+      "flat_zero_trade_months": 0,
+      "has_negative_month": true,
+      "negative_month_list": [
+        {
+          "month": "2025-02",
+          "return_pct": -0.4
+        },
+        {
+          "month": "2025-03",
+          "return_pct": -0.79
+        },
+        {
+          "month": "2025-04",
+          "return_pct": -0.58
+        },
+        {
+          "month": "2025-05",
+          "return_pct": -0.48
+        },
+        {
+          "month": "2025-06",
+          "return_pct": -0.58
+        },
+        {
+          "month": "2025-10",
+          "return_pct": -1.15
+        },
+        {
+          "month": "2025-11",
+          "return_pct": -0.05
+        },
+        {
+          "month": "2026-01",
+          "return_pct": -1.05
+        },
+        {
+          "month": "2026-04",
+          "return_pct": -0.54
+        },
+        {
+          "month": "2026-05",
+          "return_pct": -0.23
+        },
+        {
+          "month": "2026-07",
+          "return_pct": -0.87
+        },
+        {
+          "month": "2026-08",
+          "return_pct": -0.3
+        },
+        {
+          "month": "2026-10",
+          "return_pct": -0.74
+        }
+      ],
+      "best_month": {
+        "month": "2026-12",
+        "return_pct": 4.66
+      },
+      "worst_month": {
+        "month": "2025-10",
+        "return_pct": -1.15
+      },
+      "months": {
+        "2025-01": {
+          "return_pct": 0.14,
+          "usd_on_2000": 2.87,
+          "trades": 1
+        },
+        "2025-02": {
+          "return_pct": -0.4,
+          "usd_on_2000": -8.05,
+          "trades": 3
+        },
+        "2025-03": {
+          "return_pct": -0.79,
+          "usd_on_2000": -15.76,
+          "trades": 2
+        },
+        "2025-04": {
+          "return_pct": -0.58,
+          "usd_on_2000": -11.66,
+          "trades": 5
+        },
+        "2025-05": {
+          "return_pct": -0.48,
+          "usd_on_2000": -9.58,
+          "trades": 2
+        },
+        "2025-06": {
+          "return_pct": -0.58,
+          "usd_on_2000": -11.68,
+          "trades": 5
+        },
+        "2025-07": {
+          "return_pct": 3.13,
+          "usd_on_2000": 62.61,
+          "trades": 6
+        },
+        "2025-08": {
+          "return_pct": 0.2,
+          "usd_on_2000": 3.98,
+          "trades": 3
+        },
+        "2025-09": {
+          "return_pct": 0.02,
+          "usd_on_2000": 0.37,
+          "trades": 2
+        },
+        "2025-10": {
+          "return_pct": -1.15,
+          "usd_on_2000": -22.97,
+          "trades": 3
+        },
+        "2025-11": {
+          "return_pct": -0.05,
+          "usd_on_2000": -0.93,
+          "trades": 1
+        },
+        "2025-12": {
+          "return_pct": 0.46,
+          "usd_on_2000": 9.2,
+          "trades": 3
+        },
+        "2026-01": {
+          "return_pct": -1.05,
+          "usd_on_2000": -21.07,
+          "trades": 4
+        },
+        "2026-02": {
+          "return_pct": 3.11,
+          "usd_on_2000": 62.27,
+          "trades": 5
+        },
+        "2026-03": {
+          "return_pct": 0.64,
+          "usd_on_2000": 12.86,
+          "trades": 1
+        },
+        "2026-04": {
+          "return_pct": -0.54,
+          "usd_on_2000": -10.84,
+          "trades": 1
+        },
+        "2026-05": {
+          "return_pct": -0.23,
+          "usd_on_2000": -4.52,
+          "trades": 1
+        },
+        "2026-06": {
+          "return_pct": 2.79,
+          "usd_on_2000": 55.74,
+          "trades": 5
+        },
+        "2026-07": {
+          "return_pct": -0.87,
+          "usd_on_2000": -17.45,
+          "trades": 2
+        },
+        "2026-08": {
+          "return_pct": -0.3,
+          "usd_on_2000": -5.99,
+          "trades": 1
+        },
+        "2026-09": {
+          "return_pct": 1.14,
+          "usd_on_2000": 22.87,
+          "trades": 3
+        },
+        "2026-10": {
+          "return_pct": -0.74,
+          "usd_on_2000": -14.75,
+          "trades": 2
+        },
+        "2026-11": {
+          "return_pct": 0.5,
+          "usd_on_2000": 10.03,
+          "trades": 2
+        },
+        "2026-12": {
+          "return_pct": 4.66,
+          "usd_on_2000": 93.14,
+          "trades": 4
+        }
+      }
+    },
+    "PORTFOLIO_4E_23ch": {
+      "total_months": 24,
+      "positive_months": 22,
+      "negative_months": 2,
+      "flat_zero_trade_months": 0,
+      "has_negative_month": true,
+      "negative_month_list": [
+        {
+          "month": "2025-05",
+          "return_pct": -8.55
+        },
+        {
+          "month": "2026-07",
+          "return_pct": -2.91
+        }
+      ],
+      "best_month": {
+        "month": "2026-11",
+        "return_pct": 64.5
+      },
+      "worst_month": {
+        "month": "2025-05",
+        "return_pct": -8.55
+      },
+      "months": {
+        "2025-01": {
+          "return_pct": 0.6,
+          "usd_on_2000": 11.95,
+          "trades": 65
+        },
+        "2025-02": {
+          "return_pct": 14.11,
+          "usd_on_2000": 282.22,
+          "trades": 49
+        },
+        "2025-03": {
+          "return_pct": 6.03,
+          "usd_on_2000": 120.6,
+          "trades": 33
+        },
+        "2025-04": {
+          "return_pct": 17.05,
+          "usd_on_2000": 341.09,
+          "trades": 40
+        },
+        "2025-05": {
+          "return_pct": -8.55,
+          "usd_on_2000": -171.01,
+          "trades": 40
+        },
+        "2025-06": {
+          "return_pct": 10.9,
+          "usd_on_2000": 218.06,
+          "trades": 43
+        },
+        "2025-07": {
+          "return_pct": 14.74,
+          "usd_on_2000": 294.73,
+          "trades": 42
+        },
+        "2025-08": {
+          "return_pct": 1.46,
+          "usd_on_2000": 29.21,
+          "trades": 40
+        },
+        "2025-09": {
+          "return_pct": 13.45,
+          "usd_on_2000": 269.0,
+          "trades": 38
+        },
+        "2025-10": {
+          "return_pct": 4.73,
+          "usd_on_2000": 94.61,
+          "trades": 48
+        },
+        "2025-11": {
+          "return_pct": 11.47,
+          "usd_on_2000": 229.38,
+          "trades": 49
+        },
+        "2025-12": {
+          "return_pct": 13.01,
+          "usd_on_2000": 260.29,
+          "trades": 39
+        },
+        "2026-01": {
+          "return_pct": 9.85,
+          "usd_on_2000": 197.08,
+          "trades": 50
+        },
+        "2026-02": {
+          "return_pct": 17.53,
+          "usd_on_2000": 350.62,
+          "trades": 61
+        },
+        "2026-03": {
+          "return_pct": 7.72,
+          "usd_on_2000": 154.42,
+          "trades": 86
+        },
+        "2026-04": {
+          "return_pct": 1.23,
+          "usd_on_2000": 24.65,
+          "trades": 70
+        },
+        "2026-05": {
+          "return_pct": 4.73,
+          "usd_on_2000": 94.63,
+          "trades": 85
+        },
+        "2026-06": {
+          "return_pct": 51.01,
+          "usd_on_2000": 1020.19,
+          "trades": 82
+        },
+        "2026-07": {
+          "return_pct": -2.91,
+          "usd_on_2000": -58.19,
+          "trades": 105
+        },
+        "2026-08": {
+          "return_pct": 20.21,
+          "usd_on_2000": 404.25,
+          "trades": 86
+        },
+        "2026-09": {
+          "return_pct": 24.4,
+          "usd_on_2000": 487.96,
+          "trades": 161
+        },
+        "2026-10": {
+          "return_pct": 37.72,
+          "usd_on_2000": 754.45,
+          "trades": 240
+        },
+        "2026-11": {
+          "return_pct": 64.5,
+          "usd_on_2000": 1290.06,
+          "trades": 219
+        },
+        "2026-12": {
+          "return_pct": 23.02,
+          "usd_on_2000": 460.36,
+          "trades": 168
+        }
+      }
+    }
+  },
+  "full_history": {
+    "E1_stage40_2_10ch": {
+      "trades": 1828,
+      "wins": 799,
+      "losses": 1029,
+      "win_rate_pct": 43.71,
+      "net_return_pct": 382.83,
+      "net_usd_on_2000": 7656.65,
+      "net_chart_r": 334.31,
+      "net_port_r": 255.22,
+      "profit_factor": 1.63,
+      "expectancy_chart_r": 0.1829,
+      "expectancy_pct": 0.2094,
+      "avg_win_chart_r": 1.096,
+      "avg_loss_chart_r": 0.526,
+      "payoff_ratio": 2.08,
+      "max_dd_pct": 17.07,
+      "max_dd_usd_on_2000": 341.39,
+      "max_dd_chart_r": 11.38,
+      "max_dd_port_r": 11.38,
+      "first_exit_date": "2022-08-30",
+      "last_exit_date": "2026-12-18"
+    },
+    "E2_v1_2_4ch_DXYgated": {
+      "trades": 313,
+      "wins": 194,
+      "losses": 119,
+      "win_rate_pct": 61.98,
+      "net_return_pct": 41.73,
+      "net_usd_on_2000": 834.65,
+      "net_chart_r": 83.47,
+      "net_port_r": 27.82,
+      "profit_factor": 1.76,
+      "expectancy_chart_r": 0.2667,
+      "expectancy_pct": 0.1333,
+      "avg_win_chart_r": 0.997,
+      "avg_loss_chart_r": 0.924,
+      "payoff_ratio": 1.08,
+      "max_dd_pct": 3.13,
+      "max_dd_usd_on_2000": 62.63,
+      "max_dd_chart_r": 6.26,
+      "max_dd_port_r": 2.09,
+      "first_exit_date": "2022-08-15",
+      "last_exit_date": "2026-12-21"
+    },
+    "E3_v1_2_4ch": {
+      "trades": 446,
+      "wins": 261,
+      "losses": 185,
+      "win_rate_pct": 58.52,
+      "net_return_pct": 45.3,
+      "net_usd_on_2000": 906.05,
+      "net_chart_r": 90.61,
+      "net_port_r": 30.2,
+      "profit_factor": 1.68,
+      "expectancy_chart_r": 0.2032,
+      "expectancy_pct": 0.1016,
+      "avg_win_chart_r": 0.861,
+      "avg_loss_chart_r": 0.725,
+      "payoff_ratio": 1.19,
+      "max_dd_pct": 3.09,
+      "max_dd_usd_on_2000": 61.71,
+      "max_dd_chart_r": 6.17,
+      "max_dd_port_r": 2.06,
+      "first_exit_date": "2011-01-05",
+      "last_exit_date": "2026-12-16"
+    },
+    "E4_v1_1_5ch_swapfree": {
+      "trades": 237,
+      "wins": 95,
+      "losses": 142,
+      "win_rate_pct": 40.08,
+      "net_return_pct": 39.2,
+      "net_usd_on_2000": 783.98,
+      "net_chart_r": 78.4,
+      "net_port_r": 26.13,
+      "profit_factor": 1.84,
+      "expectancy_chart_r": 0.3308,
+      "expectancy_pct": 0.1654,
+      "avg_win_chart_r": 1.813,
+      "avg_loss_chart_r": 0.661,
+      "payoff_ratio": 2.74,
+      "max_dd_pct": 8.45,
+      "max_dd_usd_on_2000": 169.04,
+      "max_dd_chart_r": 16.9,
+      "max_dd_port_r": 5.63,
+      "first_exit_date": "2020-08-02",
+      "last_exit_date": "2026-12-22"
+    },
+    "E4_v1_1_5ch_swap005_stress": {
+      "trades": 237,
+      "wins": 91,
+      "losses": 146,
+      "win_rate_pct": 38.4,
+      "net_return_pct": 30.52,
+      "net_usd_on_2000": 610.37,
+      "net_chart_r": 61.04,
+      "net_port_r": 20.35,
+      "profit_factor": 1.61,
+      "expectancy_chart_r": 0.2575,
+      "expectancy_pct": 0.1288,
+      "avg_win_chart_r": 1.77,
+      "avg_loss_chart_r": 0.685,
+      "payoff_ratio": 2.58,
+      "max_dd_pct": 10.23,
+      "max_dd_usd_on_2000": 204.51,
+      "max_dd_chart_r": 20.45,
+      "max_dd_port_r": 6.82,
+      "first_exit_date": "2020-08-02",
+      "last_exit_date": "2026-12-22"
+    },
+    "PORTFOLIO_4E_23ch": {
+      "trades": 2824,
+      "wins": 1349,
+      "losses": 1475,
+      "win_rate_pct": 47.77,
+      "net_return_pct": 509.07,
+      "net_usd_on_2000": 10181.33,
+      "net_chart_r": 586.78,
+      "net_port_r": 339.38,
+      "profit_factor": 1.66,
+      "expectancy_chart_r": 0.2078,
+      "expectancy_pct": 0.1803,
+      "avg_win_chart_r": 1.087,
+      "avg_loss_chart_r": 0.596,
+      "payoff_ratio": 1.82,
+      "max_dd_pct": 20.86,
+      "max_dd_usd_on_2000": 417.22,
+      "max_dd_chart_r": 21.14,
+      "max_dd_port_r": 13.91,
+      "first_exit_date": "2011-01-05",
+      "last_exit_date": "2026-12-22"
+    }
+  }
+}
