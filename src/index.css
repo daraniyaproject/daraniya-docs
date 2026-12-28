@@ -19,6 +19,7 @@
   --line: #e4dfd4;
   --line-strong: #d6d0c4;
   --accent: #1d4ed8;
+  --accent-soft: rgba(29, 78, 216, 0.12);
   --heat-neg: #b91c1c;
   --heat-pos: #1d4ed8;
   --heat-mid: #f5f1e8;
@@ -35,9 +36,14 @@
   --line: #2e2b26;
   --line-strong: #3f3b34;
   --accent: #93c5fd;
+  --accent-soft: rgba(147, 197, 253, 0.14);
   --heat-neg: #f87171;
   --heat-pos: #60a5fa;
   --heat-mid: #24221e;
+}
+
+html {
+  scroll-behavior: smooth;
 }
 
 html,
@@ -53,7 +59,164 @@ body {
   font-family: var(--font-fa);
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
 }
+
+/* ==================== Animations ==================== */
+
+@keyframes pageEnter {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes floatSlow {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(16px, -18px, 0) scale(1.06);
+  }
+}
+
+@keyframes floatReverse {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(-18px, 14px, 0) scale(1.08);
+  }
+}
+
+@keyframes kenBurns {
+  0% {
+    transform: scale(1) translate3d(0, 0, 0);
+  }
+  50% {
+    transform: scale(1.055) translate3d(-1.2%, -0.8%, 0);
+  }
+  100% {
+    transform: scale(1) translate3d(0, 0, 0);
+  }
+}
+
+@keyframes pulseSoft {
+  0%,
+  100% {
+    opacity: 0.45;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.9;
+    transform: scale(1.04);
+  }
+}
+
+@keyframes dashFlow {
+  to {
+    stroke-dashoffset: -48;
+  }
+}
+
+.animate-page-enter {
+  animation: pageEnter 0.45s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-fade-up {
+  animation: fadeUp 0.55s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-float-slow {
+  animation: floatSlow 12s ease-in-out infinite;
+}
+
+.animate-float-reverse {
+  animation: floatReverse 15s ease-in-out infinite;
+}
+
+.animate-ken-burns {
+  animation: kenBurns 22s ease-in-out infinite;
+  will-change: transform;
+}
+
+.animate-ken-burns:hover {
+  animation-play-state: paused;
+}
+
+.animate-dash-flow {
+  stroke-dasharray: 6 6;
+  animation: dashFlow 2.6s linear infinite;
+}
+
+.animate-pulse-soft {
+  animation: pulseSoft 4s ease-in-out infinite;
+}
+
+/* افکت انعکاس نور روی تصاویر هنگام هاور */
+.image-sheen {
+  position: relative;
+  overflow: hidden;
+}
+
+.image-sheen::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    115deg,
+    transparent 30%,
+    rgba(255, 255, 255, 0.22) 48%,
+    transparent 66%
+  );
+  transform: translateX(120%);
+  transition: transform 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+  pointer-events: none;
+}
+
+.group:hover .image-sheen::after,
+.image-sheen:hover::after {
+  transform: translateX(-120%);
+}
+
+/* پس‌زمینه شبکه‌ای ظریف */
+.bg-hero-grid {
+  background-image:
+    linear-gradient(to right, var(--line) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--line) 1px, transparent 1px);
+  background-size: 36px 36px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-page-enter,
+  .animate-fade-up,
+  .animate-float-slow,
+  .animate-float-reverse,
+  .animate-ken-burns,
+  .animate-dash-flow,
+  .animate-pulse-soft {
+    animation: none !important;
+  }
+}
+
+/* ==================== Typography & Utilities ==================== */
 
 .ltr {
   direction: ltr;
@@ -129,8 +292,10 @@ body {
 
 .guide-prose blockquote {
   margin: 1.2rem 0;
-  padding: 0.2rem 1rem 0.2rem 0;
-  border-right: 3px solid var(--line-strong);
+  padding: 0.5rem 1.1rem;
+  border-right: 3px solid var(--accent);
+  background: var(--bg-elev);
+  border-radius: 0.5rem 0 0 0.5rem;
 }
 
 .guide-prose hr {
@@ -141,7 +306,17 @@ body {
 
 .guide-prose a {
   color: var(--accent);
-  text-underline-offset: 3px;
+  text-decoration: none;
+  background-image: linear-gradient(var(--accent), var(--accent));
+  background-position: 100% 100%;
+  background-repeat: no-repeat;
+  background-size: 0% 1.5px;
+  transition: background-size 0.25s ease, opacity 0.2s ease;
+  padding-bottom: 1px;
+}
+
+.guide-prose a:hover {
+  background-size: 100% 1.5px;
 }
 
 .guide-prose strong {
@@ -156,8 +331,8 @@ body {
   unicode-bidi: isolate;
   background: var(--bg-muted);
   border: 1px solid var(--line);
-  border-radius: 4px;
-  padding: 0.05rem 0.35rem;
+  border-radius: 5px;
+  padding: 0.08rem 0.38rem;
 }
 
 .guide-prose table {
@@ -188,11 +363,6 @@ body {
 
 .guide-prose em {
   font-style: italic;
-}
-
-.guide-prose code {
-  direction: ltr;
-  unicode-bidi: isolate;
 }
 
 .guide-prose .vol3-chart {
