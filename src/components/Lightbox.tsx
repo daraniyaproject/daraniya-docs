@@ -1,4 +1,5 @@
 import { useEffect } from "react";
+import { createPortal } from "react-dom";
 
 type Props = {
   src: string;
@@ -20,7 +21,7 @@ export function Lightbox({ src, alt, onClose }: Props) {
     };
   }, [onClose]);
 
-  return (
+  return createPortal(
     <div
       className="fixed inset-0 z-[80] flex items-center justify-center bg-black/80 p-3 sm:p-6"
       role="dialog"
@@ -41,6 +42,7 @@ export function Lightbox({ src, alt, onClose }: Props) {
         className="max-h-[92vh] max-w-[96vw] rounded-lg object-contain shadow-2xl"
         onClick={(event) => event.stopPropagation()}
       />
-    </div>
+    </div>,
+    document.body,
   );
 }
