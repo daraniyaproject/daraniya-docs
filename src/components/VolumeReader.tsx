@@ -158,7 +158,7 @@ export function VolumeReader({ volumeId, onNavigate }: Props) {
       {volumeId === "vol-4" ? (
         <div className="mx-auto max-w-[860px] rounded-2xl border border-[var(--line)] bg-[var(--bg-elev)] px-5 py-6">
           <p className="fa text-[1.02rem] leading-8 text-[var(--ink-soft)]">
-            برای دیدن نقشه، جدول‌ها و تمام ۱٬۸۲۸ معامله به‌صورت تعاملی، داشبورد خوشه‌بندی را باز کنید.
+            برای دیدن نقشه، جدول‌ها و تمام ۱٬۸۲۸ معاملهٔ پژوهش stage40.2 به‌صورت تعاملی، داشبورد خوشه‌بندی را باز کنید.
           </p>
           <a
             href={hrefFor("dashboard")}

@@ -23,11 +23,12 @@ export function splitVolume3Markdown(markdown: string): Vol3Segment[] {
       segments.push({ type: "markdown", text: before });
     }
     const chartId = CHART_ORDER[tableIndex];
-    if (!chartId) {
-      throw new Error(`Volume 3 has more than ${CHART_ORDER.length} markdown tables`);
+    if (chartId) {
+      segments.push({ type: "chart", id: chartId });
+      tableIndex += 1;
+    } else {
+      segments.push({ type: "markdown", text: table });
     }
-    segments.push({ type: "chart", id: chartId });
-    tableIndex += 1;
     lastIndex = start + table.length;
   }
 
