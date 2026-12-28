@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useState } from "react";
+import { createPortal } from "react-dom";
 import type { Components } from "react-markdown";
 import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
@@ -89,12 +90,15 @@ export function VolumeReader({ volumeId, onNavigate }: Props) {
   return (
     <div className="space-y-9">
       {/* نوار پیشرفت مطالعه در بالای صفحه */}
-      <div className="fixed inset-x-0 top-0 z-50 h-[3px] bg-transparent">
-        <div
-          className="h-full bg-[var(--accent)] transition-[width] duration-150 ease-out"
-          style={{ width: `${readProgress}%` }}
-        />
-      </div>
+      {createPortal(
+        <div className="fixed inset-x-0 top-0 z-50 h-[3px] bg-transparent">
+          <div
+            className="h-full bg-[var(--accent)] transition-[width] duration-150 ease-out"
+            style={{ width: `${readProgress}%` }}
+          />
+        </div>,
+        document.body,
+      )}
 
       {/* تصویر متحرک بالای هر جلد با افکت Ken Burns و دکمه شناور بزرگ‌نمایی */}
       <figure className="group overflow-hidden rounded-3xl border border-[var(--line)] bg-[var(--bg-elev)] shadow-sm transition-shadow duration-300 hover:shadow-md">
