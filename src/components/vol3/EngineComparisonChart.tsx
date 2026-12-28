@@ -21,7 +21,7 @@ export function EngineComparisonChart() {
   const hoverEngine = hover ? ENGINE_HISTORY.find((item) => item.id === hover.engineId) : null;
 
   return (
-    <ChartShell kicker="Chart 3 · Full history" title="Four-Engine Full-History Comparison">
+    <ChartShell kicker="Chart 3 · Full history · E1 stage40.3" title="Four-Engine Full-History Comparison">
       <div className="grid gap-4 lg:grid-cols-2">
         <ProfitFactorPanel hover={hover} onHover={setHover} />
         <HistoryPanel hover={hover} onHover={setHover} />

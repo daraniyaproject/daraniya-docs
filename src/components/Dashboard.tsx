@@ -74,9 +74,9 @@ export function Dashboard({ dark }: Props) {
     <div className="space-y-14">
       <Section heading="نمای کلی و حکم نهایی">
         <p className="fa text-[1.05rem] leading-9 text-[var(--ink-soft)]">
-          در تمام ۱٬۸۲۸ معاملهٔ زندهٔ موتور ۱ از ᗪᗩᖇᗩᑎᎥƳᗩ (نسخهٔ stage40.2، با ۱٬۰۲۸ معامله در Train و
-          ۸۰۰ معامله در OOS)، برنده‌ها و بازنده‌ها در همان خوشه‌های ویژگی‌های لحظهٔ ورود کنار هم
-          می‌نشینند و هیچ خوشهٔ زیان‌دهِ پایداری پیدا نمی‌شود.
+          این داشبورد پژوهش خوشه‌بندی روی ۱٬۸۲۸ معاملهٔ موتور ۱ در نسخهٔ stage40.2 است (۱٬۰۲۸ معامله در Train و
+          ۸۰۰ معامله در OOS). نسخهٔ زندهٔ امروز موتور ۱، stage40.3 است؛ برنده‌ها و بازنده‌های همین پژوهش در همان
+          خوشه‌های ویژگی‌های لحظهٔ ورود کنار هم می‌نشینند و هیچ خوشهٔ زیان‌دهِ پایداری پیدا نمی‌شود.
         </p>
         <p className="fa text-[1.02rem] leading-9 text-[var(--ink-soft)]">
           خوشه‌ها حال‌وهوای بازار را در لحظهٔ ورود روایت می‌کنند، نه مرز میان سود و زیان را. هر خوشهٔ
@@ -84,7 +84,7 @@ export function Dashboard({ dark }: Props) {
           می‌شود؛ پس ضررها در همان جمعی نشسته‌اند که سود را می‌سازد.
         </p>
         <div className="ltr grid gap-3 sm:grid-cols-2 xl:grid-cols-4">
-          <Metric value="1,828" label="Total Trades" detail="10 charts, stage40.2" />
+          <Metric value="1,828" label="Total Trades" detail="clustering study, stage40.2" />
           <Metric value="0" label="Persistent Losing Clusters" detail="None negative in both Train and OOS" />
           <Metric
             value={cosine.toFixed(3)}

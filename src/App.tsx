@@ -58,7 +58,7 @@ export default function App() {
             <div className="flex flex-col gap-4 rounded-2xl border border-[var(--line)] bg-[var(--bg-elev)] px-5 py-5 sm:flex-row sm:items-center sm:justify-between">
               <div>
                 <p className="ltr mono text-[11px] uppercase tracking-[0.18em] text-[var(--ink-faint)]">
-                  stage40.2 · 10 live charts
+                  clustering study · stage40.2 · 10 charts
                 </p>
                 <h1 className="fa mt-2 text-[1.35rem] font-bold leading-9 text-[var(--ink)]">
                   داشبورد تعاملی خوشه‌بندی موتور ۱
