@@ -15,31 +15,31 @@
     {
       "file": "web_data.json",
       "url": "https://daraniyaproject.github.io/daraniya-docs/data/web_data.json",
-      "description": "1,828 Engine 1 clustering trades, PCA coordinates, centroids, and charts",
+      "description": "1,484 Engine 1 stage40.3 clustering trades, PCA coordinates, centroids, and charts",
       "record_counts": {
-        "trades": 1828,
+        "trades": 1484,
         "charts": 10,
         "km4_centroids": 4,
         "win_centroids": 2,
-        "loss_centroids": 4,
+        "loss_centroids": 3,
         "evr": 2
       }
     },
     {
       "file": "results.json",
       "url": "https://daraniyaproject.github.io/daraniya-docs/data/results.json",
-      "description": "Full Engine 1 clustering statistical study results",
+      "description": "Full Engine 1 stage40.3 clustering statistical study results",
       "record_counts": {
-        "total_trades": 1828,
-        "train_trades": 1028,
-        "oos_trades": 800,
+        "total_trades": 1484,
+        "train_trades": 834,
+        "oos_trades": 650,
         "cluster_features": 19,
         "per_chart_split": 10,
         "kmeans_scan": 7,
         "gmm_scan": 7,
         "kmeans_optimal_clusters": 2,
         "kmeans_k4_clusters": 4,
-        "gmm_optimal_clusters": 6,
+        "gmm_optimal_clusters": 5,
         "decision_tree_models": 4,
         "feature_scan": 28,
         "categorical_breakdown": 5
