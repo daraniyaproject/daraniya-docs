@@ -1,0 +1,234 @@
+{
+  "brand": "ᗪᗩᖇᗩᑎᎥƳᗩ",
+  "author": "ᗪᗩᖇƳOᑌᔕᕼ.ᖇ",
+  "updated_at": "2026-12-28",
+  "portfolio_version": {
+    "engine1": "stage40.3",
+    "engine2": "v1.3",
+    "engine3": "v1.3",
+    "engine4": "v1.2",
+    "live_charts": 23,
+    "base_capital_usd": 2000
+  },
+  "base_url": "https://daraniyaproject.github.io/daraniya-docs/data/",
+  "datasets": [
+    {
+      "file": "web_data.json",
+      "url": "https://daraniyaproject.github.io/daraniya-docs/data/web_data.json",
+      "description": "1,828 Engine 1 clustering trades, PCA coordinates, centroids, and charts",
+      "record_counts": {
+        "trades": 1828,
+        "charts": 10,
+        "km4_centroids": 4,
+        "win_centroids": 2,
+        "loss_centroids": 4,
+        "evr": 2
+      }
+    },
+    {
+      "file": "results.json",
+      "url": "https://daraniyaproject.github.io/daraniya-docs/data/results.json",
+      "description": "Full Engine 1 clustering statistical study results",
+      "record_counts": {
+        "total_trades": 1828,
+        "train_trades": 1028,
+        "oos_trades": 800,
+        "cluster_features": 19,
+        "per_chart_split": 10,
+        "kmeans_scan": 7,
+        "gmm_scan": 7,
+        "kmeans_optimal_clusters": 2,
+        "kmeans_k4_clusters": 4,
+        "gmm_optimal_clusters": 6,
+        "decision_tree_models": 4,
+        "feature_scan": 28,
+        "categorical_breakdown": 5
+      }
+    },
+    {
+      "file": "vol3_charts_data.json",
+      "url": "https://daraniyaproject.github.io/daraniya-docs/data/vol3_charts_data.json",
+      "description": "Audited stage40.3 4-engine 23-chart windows and 24 monthly returns",
+      "record_counts": {
+        "windows": 4,
+        "monthly_series": 6,
+        "monthly_returns": 24,
+        "coverage_engines": 5,
+        "full_history_series": 6,
+        "portfolio_trades": 2480,
+        "engine1_trades": 1484,
+        "engine2_trades": 313,
+        "engine3_trades": 446,
+        "engine4_trades": 237,
+        "live_charts": 23,
+        "base_capital_usd": 2000
+      }
+    }
+  ],
+  "live_charts_23": [
+    {
+      "engine": "engine1",
+      "version": "stage40.3",
+      "chart": "BTCUSD 2h",
+      "risk_pct": 1.5,
+      "trades": 179
+    },
+    {
+      "engine": "engine1",
+      "version": "stage40.3",
+      "chart": "EURUSD 15m",
+      "risk_pct": 1.5,
+      "trades": 176
+    },
+    {
+      "engine": "engine1",
+      "version": "stage40.3",
+      "chart": "EURUSD 1h",
+      "risk_pct": 1.5,
+      "trades": 126
+    },
+    {
+      "engine": "engine1",
+      "version": "stage40.3",
+      "chart": "EURUSD 5m",
+      "risk_pct": 0.75,
+      "trades": 186
+    },
+    {
+      "engine": "engine1",
+      "version": "stage40.3",
+      "chart": "NDQUSD 5m",
+      "risk_pct": 0.75,
+      "trades": 190
+    },
+    {
+      "engine": "engine1",
+      "version": "stage40.3",
+      "chart": "USDCAD 1h",
+      "risk_pct": 1.5,
+      "trades": 141
+    },
+    {
+      "engine": "engine1",
+      "version": "stage40.3",
+      "chart": "XAGUSD 1h",
+      "risk_pct": 1.5,
+      "trades": 129
+    },
+    {
+      "engine": "engine1",
+      "version": "stage40.3",
+      "chart": "XAUUSD 15m",
+      "risk_pct": 1.5,
+      "trades": 190
+    },
+    {
+      "engine": "engine1",
+      "version": "stage40.3",
+      "chart": "XAUUSD 2h",
+      "risk_pct": 1.5,
+      "trades": 112
+    },
+    {
+      "engine": "engine1",
+      "version": "stage40.3",
+      "chart": "XAUUSD 4h",
+      "risk_pct": 1.5,
+      "trades": 55
+    },
+    {
+      "engine": "engine2",
+      "version": "v1.3",
+      "chart": "DJIUSD 4h",
+      "risk_pct": 0.5,
+      "trades": 93
+    },
+    {
+      "engine": "engine2",
+      "version": "v1.3",
+      "chart": "EURGBP 1D",
+      "risk_pct": 0.5,
+      "trades": 64
+    },
+    {
+      "engine": "engine2",
+      "version": "v1.3",
+      "chart": "NDQUSD 4h",
+      "risk_pct": 0.5,
+      "trades": 120
+    },
+    {
+      "engine": "engine2",
+      "version": "v1.3",
+      "chart": "SPXUSD 4h",
+      "risk_pct": 0.5,
+      "trades": 36
+    },
+    {
+      "engine": "engine3",
+      "version": "v1.3",
+      "chart": "USDCHF 4h vs EURUSD",
+      "risk_pct": 0.5,
+      "trades": 250
+    },
+    {
+      "engine": "engine3",
+      "version": "v1.3",
+      "chart": "USDCHF 1D vs DXY",
+      "risk_pct": 0.5,
+      "series": "DXY-1D 3-Pair Core",
+      "series_trades": 196
+    },
+    {
+      "engine": "engine3",
+      "version": "v1.3",
+      "chart": "USDCAD 1D vs DXY",
+      "risk_pct": 0.5,
+      "series": "DXY-1D 3-Pair Core",
+      "series_trades": 196
+    },
+    {
+      "engine": "engine3",
+      "version": "v1.3",
+      "chart": "USDJPY 1D vs DXY",
+      "risk_pct": 0.5,
+      "series": "DXY-1D 3-Pair Core",
+      "series_trades": 196
+    },
+    {
+      "engine": "engine4",
+      "version": "v1.2",
+      "chart": "ADAUSD 1D",
+      "risk_pct": 0.5,
+      "trades": 43
+    },
+    {
+      "engine": "engine4",
+      "version": "v1.2",
+      "chart": "BNBUSD 1D",
+      "risk_pct": 0.5,
+      "trades": 50
+    },
+    {
+      "engine": "engine4",
+      "version": "v1.2",
+      "chart": "BTCUSD 1D",
+      "risk_pct": 0.5,
+      "trades": 51
+    },
+    {
+      "engine": "engine4",
+      "version": "v1.2",
+      "chart": "ETHUSD 1D",
+      "risk_pct": 0.5,
+      "trades": 44
+    },
+    {
+      "engine": "engine4",
+      "version": "v1.2",
+      "chart": "XRPUSD 1D",
+      "risk_pct": 0.5,
+      "trades": 49
+    }
+  ]
+}
